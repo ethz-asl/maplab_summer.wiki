@@ -1,4 +1,4 @@
-## Please also check the [public wiki](https://github.com/ethz-asl/maplab/wiki) for more information.
+## Please also check the [summer school repo](https://github.com/ethz-asl/eth_robotics_summer_school_2019) for more information.
 
 ### Overview and Introduction
 - [[Introduction to the Maplab Framework]]
