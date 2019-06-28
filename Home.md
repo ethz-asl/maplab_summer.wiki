@@ -25,8 +25,4 @@
 - [[Console Plugin System]]
 - [[Porting from MultiagentMapping]]
 
-### Datasets
-- [[Mapbox Access]]
-- [[Convert maps from multiagent_mapping into the new format]]
-- [[Google Tango: recording and converting datasets]]
 
